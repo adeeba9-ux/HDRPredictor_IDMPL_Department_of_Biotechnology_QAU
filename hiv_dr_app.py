@@ -43,7 +43,7 @@ warnings.filterwarnings("ignore")
 # ═══════════════════════════════════════════════════════════════════════════
 
 st.set_page_config(
-    page_title="HIV-1 Pol/RT Drug Resistance Predictor (HDRPredictor)",
+    page_title="HDRPredictor_HIV-1 Pol/RT Drug Resistance Predictor",
     layout="wide",
     initial_sidebar_state="expanded",
 )
