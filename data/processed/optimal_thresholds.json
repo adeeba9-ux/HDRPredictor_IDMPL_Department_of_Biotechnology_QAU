@@ -1,0 +1,27 @@
+{
+  "TDF": {
+    "algorithm": "XGBoost",
+    "threshold": 0.36632341146469116,
+    "youden_j": 0.7261254019292605
+  },
+  "3TC": {
+    "algorithm": "RF",
+    "threshold": 0.6275095830683614,
+    "youden_j": 0.8882500113278576
+  },
+  "AZT": {
+    "algorithm": "XGBoost",
+    "threshold": 0.4662969708442688,
+    "youden_j": 0.7618718979786065
+  },
+  "EFV": {
+    "algorithm": "RF",
+    "threshold": 0.5322895847406889,
+    "youden_j": 0.8113373596958858
+  },
+  "NVP": {
+    "algorithm": "RF",
+    "threshold": 0.5030499943807046,
+    "youden_j": 0.8366908495305939
+  }
+}

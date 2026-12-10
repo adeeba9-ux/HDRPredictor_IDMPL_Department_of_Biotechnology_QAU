@@ -1,0 +1,20 @@
+name: hiv_research
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - mafft
+  - fastqc
+  - seqkit
+  - iqtree
+  - biopython
+  - blast
+  - openbabel
+  - pymol-open-source
+  - autodock-vina
+  - gromacs
+  - pip
+  - pip:
+    - -r requirements.txt
