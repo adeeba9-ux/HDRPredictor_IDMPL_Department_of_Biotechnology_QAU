@@ -10,7 +10,7 @@ M.Phil Thesis Project
 Researcher:      Ms. Adeeba Fatima
 Supervisor & PI: Dr. Muhammad Ali
 Infectious Diseases and Molecular Pathology Lab (IDMPL),
-Department of Biotechnology, NCB, Quaid-i-Azam University, Islamabad
+Department of Biotechnology, Quaid-i-Azam University, Islamabad
 
 RUN:
     streamlit run hiv_dr_app.py
@@ -1004,7 +1004,7 @@ def render_header():
         st.markdown('<p class="app-title">HDRPredictor_HIV-1 Pol/RT Drug Resistance Predictor</p>',
                     unsafe_allow_html=True)
         st.markdown('<p class="app-sub">Infectious Diseases and Molecular Pathology Lab, '
-                    'Department of Biotechnology, NCB, QAU</p>', unsafe_allow_html=True)
+                    'Department of Biotechnology, QAU</p>', unsafe_allow_html=True)
     st.markdown("---")
 
 
@@ -1014,8 +1014,7 @@ def render_sidebar(metas):
         st.markdown("**Researcher:** Ms. Adeeba Fatima")
         st.markdown("**Supervisor & PI:** Dr. Muhammad Ali")
         st.markdown("**Lab:** Infectious Diseases and Molecular Pathology Lab (IDMPL)")
-        st.markdown("**Institution:** Department of Biotechnology, National Centre for "
-                    "Bioinformatics (NCB), Quaid-i-Azam University, Islamabad")
+        st.markdown("**Institution:** Department of Biotechnology, Quaid-i-Azam University, Islamabad") 
         st.markdown("---")
 
         st.subheader("Drugs covered")
