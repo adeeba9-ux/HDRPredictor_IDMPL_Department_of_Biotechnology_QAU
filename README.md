@@ -6,7 +6,6 @@ A web-based decision-support prototype that predicts HIV-1 drug resistance from 
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-red)](https://streamlit.io/)
 [![License](https://img.shields.io/badge/License-TBD-lightgrey)](#license)
 
-**Live app:** (https://hdrpredictoridmpldepartmentofbiotechnologyappu-vjg2epwkzh8cvxj.streamlit.app/)
 
 ---
 
