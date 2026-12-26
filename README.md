@@ -11,7 +11,7 @@ A web-based decision-support prototype that predicts HIV-1 drug resistance from 
 
 ## Overview
 
-This tool predicts resistance to five first-line reverse transcriptase (RT) inhibitors:
+This pipeline predicts resistance to five first-line reverse transcriptase (RT) inhibitors:
 
 | Drug | Class | Best model | Test AUC |
 |------|-------|-----------|----------|
